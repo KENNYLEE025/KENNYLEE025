@@ -18,8 +18,8 @@ I’m Kenny Lee, a game developer focused on gameplay systems, UI/UX programming
 ## Repository Overview
 Here are a few featured repositories from my GitHub:
 
-### 1. [GameEngine](https://github.com/KENNYLEE025/GameEngine)
-A custom C++ game engine workspace containing several technical game projects and rendering experiments, including Doomenstein, Starship, GeoDash, and visual testing modules. This repository highlights engine architecture, rendering systems, gameplay loops, diagnostics, and reusable tooling.
+### 1. [GameEngine](https://github.com/KENNYLEE025/GH-Engine)
+A custom C++ game engine workspace containing libraries and dependencies for my game projects (Starship, Doomenstein, NetChess3D, GeoDash, SimpleMiner, and VoxelEngine)
 
 **Highlights**
 - Custom engine architecture in C++
